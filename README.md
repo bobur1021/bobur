@@ -14,5 +14,5 @@
   
 
   [AI Lesson rasmiy sahifasi](https://openai.com)
- ** salom 
+ ** salom  **
  
